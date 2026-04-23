@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Smart School Academic Chatbot</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <div class="aurora aurora-1"></div>
+  <div class="aurora aurora-2"></div>
+  <div class="aurora aurora-3"></div>
+  <div class="aurora aurora-4"></div>
+
+  <canvas id="space-canvas"></canvas>
+  <div id="floaties"></div>
+
+  <div class="chat-wrapper">
+    <div class="chat-header">
+      <div class="header-icon">🎓</div>
+      <div class="header-text">
+        <h1>Smart School Academic Chatbot</h1>
+        <p>Ask doubts, homework, timetable &amp; exam questions</p>
+      </div>
+      <div class="online-dot"></div>
+    </div>
+
+    <div id="chat-box">
+      <div class="msg bot-msg">
+        <div class="msg-label">🤖 Bot</div>
+        Hello 👋 Welcome to Smart School Bot!<br>Ask me anything about your academics 📚
+      </div>
+    </div>
+
+    <div class="chips" id="chips">
+      <div class="chip" onclick="quickAsk(this)">📅 Timetable</div>
+      <div class="chip" onclick="quickAsk(this)">📝 Homework</div>
+      <div class="chip" onclick="quickAsk(this)">📖 Study tips</div>
+      <div class="chip" onclick="quickAsk(this)">🧮 Maths help</div>
+      <div class="chip" onclick="quickAsk(this)">⚗️ Science</div>
+    </div>
+
+    <div class="input-area">
+      <input id="user-input" type="text" placeholder="Type your question here..." autocomplete="off" />
+      <button id="send-btn" onclick="sendMessage()">🚀</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
